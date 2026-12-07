@@ -14,7 +14,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@v3.34   # pinned: @latest has no prebuilt image and rebuilds for ~15 min
         with:
           token: ${{ secrets.METRICS_TOKEN }}   # classic PAT: read:org, read:user, repo
           user: Kahaan83
